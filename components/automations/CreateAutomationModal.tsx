@@ -105,7 +105,7 @@ export function CreateAutomationModal({ onClose }: Props) {
             <form onSubmit={handleNameNext} className="space-y-4">
               <div>
                 <label className="mb-1.5 block text-sm font-medium text-slate-700">
-                  Nom de l'automation
+                  Nom de l&apos;automation
                 </label>
                 <input
                   ref={nameRef}
@@ -180,7 +180,7 @@ export function CreateAutomationModal({ onClose }: Props) {
                   disabled={!trigger || isPending}
                   onClick={handleSubmit}
                 >
-                  Créer l'automation
+                  Créer l&apos;automation
                 </Button>
               </div>
             </div>

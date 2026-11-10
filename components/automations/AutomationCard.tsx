@@ -1,7 +1,7 @@
 "use client"
 
 import { useState, useTransition } from "react"
-import { Zap, Trash2, Play, Pause, Users, ChevronRight } from "lucide-react"
+import { Trash2, Play, Pause, Users, ChevronRight } from "lucide-react"
 import { Card } from "@/components/ui/Card"
 import { Badge } from "@/components/ui/Badge"
 import { Button } from "@/components/ui/Button"
