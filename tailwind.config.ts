@@ -18,19 +18,21 @@ const config: Config = {
           "Segoe UI",
           "sans-serif",
         ],
+        display: [
+          "Space Grotesk",
+          "Inter",
+          "ui-sans-serif",
+          "system-ui",
+          "sans-serif",
+        ],
       },
       colors: {
-        brand: {
-          50:  "#eef2ff",
-          100: "#e0e7ff",
-          200: "#c7d2fe",
-          300: "#a5b4fc",
-          400: "#818cf8",
-          500: "#6366f1",
-          600: "#4f46e5",
-          700: "#4338ca",
-          800: "#3730a3",
-          900: "#312e81",
+        gp: {
+          blue:        "#0047AB",
+          teal:        "#0097A7",
+          "teal-light":"#20B2AA",
+          navy:        "#0F2C59",
+          "navy-mid":  "#152E5B",
         },
       },
       animation: {

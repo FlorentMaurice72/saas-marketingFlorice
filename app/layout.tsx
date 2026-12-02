@@ -1,20 +1,33 @@
 import type { Metadata } from "next"
+import { Inter, Space_Grotesk } from "next/font/google"
 import "./globals.css"
 import { Providers } from "./providers"
 
+const inter = Inter({ subsets: ["latin"], variable: "--font-inter" })
+const spaceGrotesk = Space_Grotesk({
+  subsets: ["latin"],
+  variable: "--font-space-grotesk",
+})
+
 export const metadata: Metadata = {
   title: {
-    default: "FlowMarketing — Marketing Automation SaaS",
-    template: "%s | FlowMarketing",
+    default: "GestionPark — Gérez vos boxs, garages et parkings",
+    template: "%s | GestionPark",
   },
   description:
-    "Créez des campagnes marketing performantes en quelques secondes. Gérez vos audiences, automatisez vos workflows et analysez vos résultats.",
-  keywords: ["marketing automation", "campagnes", "email marketing", "SaaS"],
+    "GestionPark est l'application de gestion pour propriétaires de boxs, garages, parkings et espaces de stockage. Plan interactif, suivi des loyers, alertes automatiques, bail signé en ligne.",
+  keywords: [
+    "gestion box stockage",
+    "logiciel gestion garage",
+    "gestion parking location",
+    "suivi loyer box",
+    "bail garage électronique",
+  ],
   openGraph: {
     type: "website",
-    title: "FlowMarketing — Marketing Automation SaaS",
+    title: "GestionPark — Votre parc de box. Enfin sous contrôle.",
     description:
-      "Créez des campagnes marketing performantes en quelques secondes.",
+      "Gérez vos locations, visualisez vos disponibilités, suivez vos loyers. L'application pensée pour les propriétaires de 5 à 100 unités.",
   },
 }
 
@@ -22,7 +35,7 @@ export default function RootLayout({
   children,
 }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="fr">
+    <html lang="fr" className={`${inter.variable} ${spaceGrotesk.variable}`}>
       <body className="antialiased font-sans">
         <Providers>{children}</Providers>
       </body>
