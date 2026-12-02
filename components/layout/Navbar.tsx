@@ -8,8 +8,7 @@ export function Navbar() {
           <div className="flex items-center gap-8">
             <Link href="/" className="flex items-center gap-2 group">
               <div
-                className="flex h-8 w-8 items-center justify-center rounded-lg transition-transform group-hover:scale-105"
-                style={{ backgroundColor: "#0047AB" }}
+                className="flex h-8 w-8 items-center justify-center rounded-lg bg-gp-blue transition-transform group-hover:scale-105"
               >
                 <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
                   <rect x="2" y="2" width="5" height="5" rx="1.5" fill="white" />
@@ -50,8 +49,7 @@ export function Navbar() {
             </Link>
             <Link
               href="/auth/register"
-              className="inline-flex h-9 items-center justify-center rounded-lg px-4 text-sm font-semibold text-white transition-colors"
-              style={{ backgroundColor: "#0097A7" }}
+              className="inline-flex h-9 items-center justify-center rounded-lg bg-gp-teal px-4 text-sm font-semibold text-white transition-colors hover:bg-gp-teal/90"
             >
               Essai gratuit
             </Link>
