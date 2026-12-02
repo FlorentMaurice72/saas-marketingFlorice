@@ -267,7 +267,7 @@ export default function LandingPage() {
       <Navbar />
 
       {/* ── HERO ────────────────────────────────────────────────────── */}
-      <section className="pt-24 pb-16 sm:pt-32 sm:pb-20 overflow-hidden" style={{ background: "linear-gradient(160deg,#0F2C59 0%,#152E5B 55%,#1A4080 100%)" }}>
+      <section className="pt-24 pb-16 sm:pt-32 sm:pb-20 overflow-hidden bg-gradient-to-br from-gp-navy via-gp-navy-mid to-gp-blue">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="grid gap-12 lg:grid-cols-2 lg:gap-16 items-center">
             {/* Left */}
@@ -279,7 +279,7 @@ export default function LandingPage() {
 
               <h1 className="font-display text-4xl font-bold leading-[1.15] tracking-tight text-white sm:text-5xl lg:text-[3.25rem] mb-6">
                 Votre parc de box.{" "}
-                <span style={{ color: "#0097A7" }}>Enfin sous contrôle.</span>
+                <span className="text-gp-teal">Enfin sous contrôle.</span>
               </h1>
 
               <p className="text-lg leading-relaxed text-white/70 mb-8 max-w-lg">
@@ -289,8 +289,7 @@ export default function LandingPage() {
               <div className="flex flex-wrap gap-3 mb-8">
                 <Link
                   href="/auth/register"
-                  className="inline-flex h-12 items-center gap-2 rounded-xl px-7 text-base font-semibold text-white transition-all hover:opacity-90"
-                  style={{ backgroundColor: "#0097A7" }}
+                  className="inline-flex h-12 items-center gap-2 rounded-xl bg-gp-teal hover:bg-gp-teal/90 px-7 text-base font-semibold text-white transition-all"
                 >
                   Essayer gratuitement
                   <ArrowRight className="h-4 w-4" />
@@ -306,7 +305,7 @@ export default function LandingPage() {
               <div className="flex flex-wrap gap-5">
                 {["Aucune carte bancaire", "Configuré en 5 minutes", "Données en France"].map((t) => (
                   <span key={t} className="flex items-center gap-1.5 text-sm text-white/60">
-                    <Check className="h-3.5 w-3.5" style={{ color: "#0097A7" }} />
+                    <Check className="h-3.5 w-3.5 text-gp-teal" />
                     {t}
                   </span>
                 ))}
@@ -316,11 +315,11 @@ export default function LandingPage() {
             {/* Right — dashboard mockup */}
             <div className="rounded-2xl border border-white/10 bg-white/5 p-1.5 shadow-2xl backdrop-blur">
               <div className="rounded-xl bg-white overflow-hidden">
-                <div className="flex items-center gap-2 border-b border-slate-100 px-5 py-3">
+                <div className="flex items-center gap-2 border-b border-neutral-100 px-5 py-3">
                   <div className="h-3 w-3 rounded-full bg-red-400" />
                   <div className="h-3 w-3 rounded-full bg-amber-400" />
                   <div className="h-3 w-3 rounded-full bg-emerald-400" />
-                  <div className="ml-4 h-5 w-40 rounded-full bg-slate-100" />
+                  <div className="ml-4 h-5 w-40 rounded-full bg-neutral-100" />
                 </div>
                 <div className="p-5">
                   {/* KPI tiles */}
@@ -331,14 +330,14 @@ export default function LandingPage() {
                       { label: "Impayés", value: "180 €", color: "text-red-500" },
                       { label: "Baux actifs", value: "43", color: "text-slate-700" },
                     ].map((k) => (
-                      <div key={k.label} className="rounded-xl border border-slate-100 bg-slate-50 p-3">
+                      <div key={k.label} className="rounded-xl border border-neutral-100 bg-neutral-50 p-3">
                         <p className="text-xs text-slate-400 mb-1">{k.label}</p>
                         <p className={`text-lg font-display font-bold ${k.color}`}>{k.value}</p>
                       </div>
                     ))}
                   </div>
                   {/* Mini park grid */}
-                  <div className="rounded-xl border border-slate-100 bg-slate-50 p-3">
+                  <div className="rounded-xl border border-neutral-100 bg-neutral-50 p-3">
                     <p className="text-xs font-semibold text-slate-500 mb-2">Plan interactif — Entrepôt Roissy A</p>
                     <div className="grid grid-cols-10 gap-1">
                       {["loué","loué","libre","loué","loué","réservé","loué","libre","loué","loué",
@@ -362,7 +361,7 @@ export default function LandingPage() {
       </section>
 
       {/* ── STATS ───────────────────────────────────────────────────── */}
-      <section className="border-y border-slate-100 bg-slate-50/60 py-12">
+      <section className="border-y border-neutral-100 bg-neutral-50/60 py-12">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-2 gap-8 sm:grid-cols-4 text-center">
             {[
@@ -372,7 +371,7 @@ export default function LandingPage() {
               { value: "1 clic", label: "Pour enregistrer un paiement et envoyer la quittance" },
             ].map((s) => (
               <div key={s.label}>
-                <p className="font-display text-3xl font-bold" style={{ color: "#0047AB" }}>{s.value}</p>
+                <p className="font-display text-3xl font-bold text-gp-blue">{s.value}</p>
                 <p className="mt-1 text-sm text-slate-500">{s.label}</p>
               </div>
             ))}
@@ -381,10 +380,10 @@ export default function LandingPage() {
       </section>
 
       {/* ── PROBLEM ─────────────────────────────────────────────────── */}
-      <section className="py-20" style={{ backgroundColor: "#0F2C59" }}>
+      <section className="py-20 bg-gp-navy">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="mb-12 text-center">
-            <p className="mb-4 text-sm font-semibold uppercase tracking-widest" style={{ color: "#0097A7" }}>Le constat</p>
+            <p className="mb-4 text-sm font-semibold uppercase tracking-widest text-gp-teal">Le constat</p>
             <h2 className="font-display text-3xl font-bold text-white sm:text-4xl">
               Vous gérez encore vos boxs<br className="hidden sm:block" /> avec un tableur ?
             </h2>
@@ -405,7 +404,7 @@ export default function LandingPage() {
       <section id="fonctionnalites" className="py-8">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="mb-6 pt-14 text-center">
-            <p className="mb-3 text-sm font-semibold uppercase tracking-widest" style={{ color: "#0097A7" }}>Fonctionnalités</p>
+            <p className="mb-3 text-sm font-semibold uppercase tracking-widest text-gp-teal">Fonctionnalités</p>
             <h2 className="font-display text-3xl font-bold text-slate-900 sm:text-4xl">
               Tout votre parc, une seule interface.
             </h2>
@@ -419,24 +418,24 @@ export default function LandingPage() {
                 <div className={`grid gap-10 lg:grid-cols-2 lg:gap-16 items-center ${isFlipped ? "lg:[&>*:first-child]:order-2" : ""}`}>
                   {/* Text */}
                   <div>
-                    <p className="mb-3 text-xs font-bold uppercase tracking-widest" style={{ color: "#0097A7" }}>{f.label}</p>
+                    <p className="mb-3 text-xs font-bold uppercase tracking-widest text-gp-teal">{f.label}</p>
                     <h3 className="font-display mb-4 text-2xl font-bold text-slate-900 sm:text-3xl">{f.title}</h3>
                     <p className="mb-6 text-slate-500 leading-relaxed">{f.desc}</p>
                     <ul className="mb-6 space-y-2.5">
                       {f.checks.map((c) => (
                         <li key={c} className="flex items-start gap-2.5 text-sm text-slate-700">
-                          <Check className="mt-0.5 h-4 w-4 shrink-0" style={{ color: "#0097A7" }} />
+                          <Check className="mt-0.5 h-4 w-4 shrink-0 text-gp-teal" />
                           {c}
                         </li>
                       ))}
                     </ul>
-                    <div className="rounded-xl border p-4 text-sm" style={{ borderColor: "#99F6E4", backgroundColor: "#F0FDFC" }}>
-                      <span className="mr-2 text-xs font-bold uppercase tracking-wider" style={{ color: "#0097A7" }}>Bénéfice clé</span>
+                    <div className="rounded-xl border border-teal-200 bg-teal-50 p-4 text-sm">
+                      <span className="mr-2 text-xs font-bold uppercase tracking-wider text-gp-teal">Bénéfice clé</span>
                       <span className="text-slate-600">{f.benefit}</span>
                     </div>
                   </div>
                   {/* Mockup */}
-                  <div className="rounded-2xl border border-slate-200 bg-slate-50 p-3 shadow-lg">
+                  <div className="rounded-2xl border border-neutral-200 bg-neutral-50 p-3 shadow-md">
                     <div className="flex items-center gap-2 mb-3">
                       <div className="h-2.5 w-2.5 rounded-full bg-red-400" />
                       <div className="h-2.5 w-2.5 rounded-full bg-amber-400" />
@@ -455,7 +454,7 @@ export default function LandingPage() {
       <section id="demo" className="bg-slate-50 py-20 border-y border-slate-100">
         <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
           <div className="mb-10 text-center">
-            <p className="mb-3 text-sm font-semibold uppercase tracking-widest" style={{ color: "#0097A7" }}>Essayez maintenant</p>
+            <p className="mb-3 text-sm font-semibold uppercase tracking-widest text-gp-teal">Essayez maintenant</p>
             <h2 className="font-display text-3xl font-bold text-slate-900 sm:text-4xl">
               Explorez un parc de démonstration
             </h2>
@@ -471,14 +470,14 @@ export default function LandingPage() {
       <section id="pour-qui" className="py-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="mb-12 text-center">
-            <p className="mb-3 text-sm font-semibold uppercase tracking-widest" style={{ color: "#0097A7" }}>Pour qui ?</p>
+            <p className="mb-3 text-sm font-semibold uppercase tracking-widest text-gp-teal">Pour qui ?</p>
             <h2 className="font-display text-3xl font-bold text-slate-900 sm:text-4xl">
               Fait pour les propriétaires indépendants
             </h2>
           </div>
           <div className="grid gap-6 sm:grid-cols-3">
             {PROFILES.map((p) => (
-              <div key={p.title} className="rounded-2xl border border-slate-200 bg-white p-8 hover:shadow-md transition-shadow">
+              <div key={p.title} className="rounded-2xl border border-neutral-200 bg-white p-8 hover:shadow-md transition-shadow">
                 <div className="mb-5 text-4xl">{p.emoji}</div>
                 <h3 className="font-display mb-3 text-lg font-bold text-slate-900">{p.title}</h3>
                 <p className="text-sm leading-relaxed text-slate-500">{p.desc}</p>
@@ -491,14 +490,14 @@ export default function LandingPage() {
       {/* ── PRICING ─────────────────────────────────────────────────── */}
       <section id="tarifs" className="py-20 bg-slate-50 border-y border-slate-100">
         <div className="mx-auto max-w-2xl px-4 text-center sm:px-6 lg:px-8">
-          <p className="mb-3 text-sm font-semibold uppercase tracking-widest" style={{ color: "#0097A7" }}>Tarifs</p>
+          <p className="mb-3 text-sm font-semibold uppercase tracking-widest text-gp-teal">Tarifs</p>
           <h2 className="font-display mb-3 text-3xl font-bold text-slate-900 sm:text-4xl">
             Simple et transparent
           </h2>
           <p className="mb-10 text-slate-500">Un seul plan qui inclut tout. Pas de surprise, pas de frais cachés.</p>
 
-          <div className="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-lg">
-            <div className="px-8 py-10 text-white" style={{ background: "linear-gradient(135deg, #0F2C59 0%, #0047AB 100%)" }}>
+          <div className="overflow-hidden rounded-2xl border border-neutral-200 bg-white shadow-lg">
+            <div className="px-8 py-10 text-white bg-gradient-to-br from-gp-navy to-gp-blue">
               <p className="mb-2 text-sm font-medium text-white/60">Accès complet</p>
               <div className="flex items-baseline justify-center gap-2">
                 <span className="font-display text-5xl font-bold">99 €</span>
@@ -510,15 +509,14 @@ export default function LandingPage() {
               <ul className="mb-8 grid gap-3 sm:grid-cols-2">
                 {PLAN_INCLUDES.map((item) => (
                   <li key={item} className="flex items-start gap-2.5 text-sm text-slate-700">
-                    <Check className="mt-0.5 h-4 w-4 shrink-0" style={{ color: "#0097A7" }} />
+                    <Check className="mt-0.5 h-4 w-4 shrink-0 text-gp-teal" />
                     {item}
                   </li>
                 ))}
               </ul>
               <Link
                 href="/auth/register"
-                className="inline-flex w-full items-center justify-center gap-2 rounded-xl py-3.5 text-base font-semibold text-white transition-opacity hover:opacity-90"
-                style={{ backgroundColor: "#0097A7" }}
+                className="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-gp-teal hover:bg-gp-teal/90 py-3.5 text-base font-semibold text-white transition-opacity"
               >
                 Commencer l&apos;essai gratuit
                 <ArrowRight className="h-4 w-4" />
@@ -538,7 +536,7 @@ export default function LandingPage() {
           </h2>
           <div className="space-y-5">
             {FAQ.map((item) => (
-              <div key={item.q} className="rounded-xl border border-slate-200 bg-white p-6">
+              <div key={item.q} className="rounded-xl border border-neutral-200 bg-white p-6">
                 <h3 className="font-display mb-2 font-semibold text-slate-900">{item.q}</h3>
                 <p className="text-sm leading-relaxed text-slate-500">{item.a}</p>
               </div>
@@ -548,7 +546,7 @@ export default function LandingPage() {
       </section>
 
       {/* ── CTA FINAL ───────────────────────────────────────────────── */}
-      <section className="py-24 text-center" style={{ background: "linear-gradient(135deg,#0F2C59 0%,#0047AB 100%)" }}>
+      <section className="py-24 text-center bg-gradient-to-br from-gp-navy to-gp-blue">
         <div className="mx-auto max-w-2xl px-4 sm:px-6 lg:px-8">
           <h2 className="font-display mb-4 text-3xl font-bold text-white sm:text-4xl">
             Prêt à simplifier votre gestion ?
@@ -559,8 +557,7 @@ export default function LandingPage() {
           <div className="flex flex-wrap justify-center gap-3">
             <Link
               href="/auth/register"
-              className="inline-flex h-12 items-center gap-2 rounded-xl px-8 text-base font-semibold text-white transition-opacity hover:opacity-90"
-              style={{ backgroundColor: "#0097A7" }}
+              className="inline-flex h-12 items-center gap-2 rounded-xl bg-gp-teal hover:bg-gp-teal/90 px-8 text-base font-semibold text-white transition-opacity"
             >
               Commencer gratuitement
               <ArrowRight className="h-4 w-4" />
@@ -575,7 +572,7 @@ export default function LandingPage() {
           <div className="mt-8 flex flex-wrap justify-center gap-6">
             {["Aucune carte bancaire", "Configuré en 5 minutes", "Données hébergées en France"].map((t) => (
               <span key={t} className="flex items-center gap-1.5 text-sm text-white/60">
-                <Check className="h-3.5 w-3.5" style={{ color: "#0097A7" }} />
+                <Check className="h-3.5 w-3.5 text-gp-teal" />
                 {t}
               </span>
             ))}
@@ -584,11 +581,11 @@ export default function LandingPage() {
       </section>
 
       {/* ── FOOTER ──────────────────────────────────────────────────── */}
-      <footer className="border-t border-slate-200 py-10">
+      <footer className="border-t border-neutral-200 py-10">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col items-center gap-5 sm:flex-row sm:justify-between">
             <div className="flex items-center gap-2">
-              <div className="flex h-6 w-6 items-center justify-center rounded-md" style={{ backgroundColor: "#0047AB" }}>
+              <div className="flex h-6 w-6 items-center justify-center rounded-md bg-gp-blue">
                 <svg width="12" height="12" viewBox="0 0 16 16" fill="none"><rect x="2" y="2" width="5" height="5" rx="1.5" fill="white" /><rect x="9" y="2" width="5" height="5" rx="1.5" fill="white" opacity=".7" /><rect x="2" y="9" width="5" height="5" rx="1.5" fill="white" opacity=".7" /><rect x="9" y="9" width="5" height="5" rx="1.5" fill="white" opacity=".45" /></svg>
               </div>
               <span className="font-display text-sm font-bold text-slate-900">GestionPark</span>
