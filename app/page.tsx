@@ -367,7 +367,7 @@ export default function LandingPage() {
           <div className="grid grid-cols-2 gap-8 sm:grid-cols-4 text-center">
             {[
               { value: "5 min", label: "Pour créer votre bien et vos premiers boxs" },
-              { value: "Zéro impayé", label: "Oublié grâce aux relances automatiques" },
+              { value: "Alertes auto", label: "Gardez le contrôle de vos impayés" },
               { value: "0 €", label: "De frais cachés — un seul abonnement" },
               { value: "1 clic", label: "Pour enregistrer un paiement et envoyer la quittance" },
             ].map((s) => (
