@@ -16,7 +16,7 @@ interface BoxData {
 const BOXES: BoxData[] = [
   { id: "A-01", surface: 12, loyer: 95,  status: "loué",         locataire: "M. Dupont",  depuis: "mars 2025" },
   { id: "A-02", surface: 8,  loyer: 72,  status: "loué",         locataire: "Mme Leroy",  depuis: "juin 2025" },
-  { id: "A-03", surface: 15, loyer: 120, status: "libre" },
+  { id: "A-03", surface: 15, loyer: 120, status: "libre" }, // "libre" = "vacant" dans l'app — terme plus positif pour la vitrine
   { id: "A-04", surface: 10, loyer: 85,  status: "réservé" },
   { id: "A-05", surface: 12, loyer: 95,  status: "loué",         locataire: "M. Martin",  depuis: "jan. 2026" },
   { id: "A-06", surface: 20, loyer: 155, status: "loué",         locataire: "SCI Etoile", depuis: "avr. 2024" },
