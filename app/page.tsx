@@ -2,6 +2,7 @@ import Link from "next/link";
 import { Check, ArrowRight, Bell, FileText, TrendingUp, Grid3x3 } from "lucide-react";
 import { Navbar } from "@/components/layout/Navbar";
 import { ParcInteractif } from "@/components/marketing/ParcInteractif";
+import { PricingSection } from "@/components/PricingSection";
 
 // ── Static data ──────────────────────────────────────────────────────────────
 
@@ -80,17 +81,6 @@ const PROFILES = [
   },
 ];
 
-const PLAN_INCLUDES = [
-  "Boxs, garages, parkings, entrepôts illimités",
-  "Plan interactif avec codes couleur",
-  "Suivi des loyers et quittances automatiques",
-  "Alertes impayés, fin de bail et révision ICC",
-  "État des lieux d'entrée et de sortie",
-  "Signature électronique YouSign",
-  "Export comptable CSV et bilan PDF",
-  "Multi-sites",
-  "Support par email",
-];
 
 const FAQ = [
   {
@@ -488,45 +478,7 @@ export default function LandingPage() {
       </section>
 
       {/* ── PRICING ─────────────────────────────────────────────────── */}
-      <section id="tarifs" className="py-20 bg-slate-50 border-y border-slate-100">
-        <div className="mx-auto max-w-2xl px-4 text-center sm:px-6 lg:px-8">
-          <p className="mb-3 text-sm font-semibold uppercase tracking-widest text-gp-teal">Tarifs</p>
-          <h2 className="font-display mb-3 text-3xl font-bold text-slate-900 sm:text-4xl">
-            Simple et transparent
-          </h2>
-          <p className="mb-10 text-slate-500">Un seul plan qui inclut tout. Pas de surprise, pas de frais cachés.</p>
-
-          <div className="overflow-hidden rounded-2xl border border-neutral-200 bg-white shadow-lg">
-            <div className="px-8 py-10 text-white bg-gradient-to-br from-gp-navy to-gp-blue">
-              <p className="mb-2 text-sm font-medium text-white/60">Accès complet</p>
-              <div className="flex items-baseline justify-center gap-2">
-                <span className="font-display text-5xl font-bold">99 €</span>
-                <span className="text-white/60">/an</span>
-              </div>
-              <p className="mt-2 text-sm text-white/60">ou 9,90 € /mois · Essai gratuit 30 jours</p>
-            </div>
-            <div className="p-8">
-              <ul className="mb-8 grid gap-3 sm:grid-cols-2">
-                {PLAN_INCLUDES.map((item) => (
-                  <li key={item} className="flex items-start gap-2.5 text-sm text-slate-700">
-                    <Check className="mt-0.5 h-4 w-4 shrink-0 text-gp-teal" />
-                    {item}
-                  </li>
-                ))}
-              </ul>
-              <Link
-                href="/auth/register"
-                className="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-gp-teal hover:bg-gp-teal/90 py-3.5 text-base font-semibold text-white transition-opacity"
-              >
-                Commencer l&apos;essai gratuit
-                <ArrowRight className="h-4 w-4" />
-              </Link>
-              <p className="mt-3 text-center text-xs text-slate-400">Aucune carte bancaire requise</p>
-
-            </div>
-          </div>
-        </div>
-      </section>
+      <PricingSection />
 
       {/* ── FAQ ─────────────────────────────────────────────────────── */}
       <section className="py-20">
