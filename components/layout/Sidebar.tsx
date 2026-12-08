@@ -10,6 +10,19 @@ import {
   Settings,
   ChevronRight,
 } from "lucide-react"
+
+function LogoMark() {
+  return (
+    <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-gp-teal">
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+        <rect x="2" y="2" width="5" height="5" rx="1.5" fill="white" />
+        <rect x="9" y="2" width="5" height="5" rx="1.5" fill="white" opacity=".7" />
+        <rect x="2" y="9" width="5" height="5" rx="1.5" fill="white" opacity=".7" />
+        <rect x="9" y="9" width="5" height="5" rx="1.5" fill="white" opacity=".45" />
+      </svg>
+    </div>
+  )
+}
 import { cn } from "@/lib/utils/cn"
 import { Badge } from "@/components/ui/Badge"
 import { LogoutButton } from "@/components/auth/LogoutButton"
@@ -80,11 +93,9 @@ export function Sidebar({ user }: SidebarProps) {
     <aside className="flex h-full w-60 shrink-0 flex-col border-r border-slate-200 bg-white">
       {/* Logo */}
       <div className="flex h-16 shrink-0 items-center gap-2 border-b border-slate-100 px-5">
-        <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-indigo-600">
-          <Zap className="h-4 w-4 text-white" />
-        </div>
-        <span className="font-semibold tracking-tight text-slate-900">
-          FlowMarketing
+        <LogoMark />
+        <span className="font-display font-bold tracking-tight text-gp-navy">
+          GestionPark
         </span>
       </div>
 
