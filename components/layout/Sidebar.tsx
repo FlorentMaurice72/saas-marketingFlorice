@@ -116,7 +116,7 @@ export function Sidebar({ user }: SidebarProps) {
               className={cn(
                 "group flex items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium transition-colors",
                 active
-                  ? "bg-indigo-50 text-indigo-700"
+                  ? "bg-gp-teal/10 text-gp-teal"
                   : "text-slate-600 hover:bg-slate-50 hover:text-slate-900"
               )}
             >
@@ -124,7 +124,7 @@ export function Sidebar({ user }: SidebarProps) {
                 className={cn(
                   "h-4 w-4 shrink-0 transition-colors",
                   active
-                    ? "text-indigo-600"
+                    ? "text-gp-teal"
                     : "text-slate-400 group-hover:text-slate-600"
                 )}
               />
@@ -134,7 +134,7 @@ export function Sidebar({ user }: SidebarProps) {
                   {itemWithBadge.badge}
                 </Badge>
               )}
-              {active && <ChevronRight className="h-3 w-3 text-indigo-400" />}
+              {active && <ChevronRight className="h-3 w-3 text-gp-teal/60" />}
             </Link>
           )
         })}
@@ -152,14 +152,14 @@ export function Sidebar({ user }: SidebarProps) {
               className={cn(
                 "flex items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium transition-colors",
                 active
-                  ? "bg-indigo-50 text-indigo-700"
+                  ? "bg-gp-teal/10 text-gp-teal"
                   : "text-slate-600 hover:bg-slate-50 hover:text-slate-900"
               )}
             >
               <Icon
                 className={cn(
                   "h-4 w-4 shrink-0",
-                  active ? "text-indigo-600" : "text-slate-400"
+                  active ? "text-gp-teal" : "text-slate-400"
                 )}
               />
               {item.label}
@@ -170,7 +170,7 @@ export function Sidebar({ user }: SidebarProps) {
         {/* User card */}
         <div className="mt-2 flex items-center gap-3 rounded-lg px-3 py-2">
           {/* Avatar */}
-          <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-indigo-500 to-violet-600 text-xs font-semibold text-white">
+          <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-gp-teal to-gp-blue text-xs font-semibold text-white">
             {initials}
           </div>
 
