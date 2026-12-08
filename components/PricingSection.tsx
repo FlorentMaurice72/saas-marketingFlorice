@@ -37,7 +37,6 @@ const PLANS = [
       "Relances impayés automatiques",
       "Avis d'échéance mensuel automatique",
       "Export comptable complet (bilan annuel)",
-      "Signature électronique YouSign",
       "Support prioritaire",
     ],
     recommande: true,
